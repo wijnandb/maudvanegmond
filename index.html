@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Her World — A Celebration</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Manrope:wght@200;300;400;500&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Film Grain Overlay -->
+  <svg class="film-grain" xmlns="http://www.w3.org/2000/svg">
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <rect width="100%" height="100%" filter="url(#grain)"/>
+  </svg>
+
+  <!-- Custom Cursor -->
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+
+  <!-- Loading Screen -->
+  <div class="loading-screen" id="loading">
+    <div class="loading-content">
+      <h1 class="loading-name" aria-label="Maud">
+        <span class="letter">M</span><span class="letter">a</span><span class="letter">u</span><span class="letter">d</span>
+      </h1>
+      <div class="loading-line"></div>
+    </div>
+  </div>
+
+  <!-- Section 1: Hero -->
+  <section class="hero" id="hero">
+    <div class="hero-gradient-mesh"></div>
+    <div class="hero-botanicals">
+      <svg class="botanical botanical-1" viewBox="0 0 200 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M100 280 Q60 200 80 140 Q50 120 30 80 Q60 100 80 130 Q70 80 90 20 Q100 80 95 130 Q120 100 150 80 Q130 120 100 140 Q120 200 100 280Z" stroke="#A8B5A0" stroke-width="1" fill="none" opacity="0.5"/>
+        <path d="M90 200 Q70 160 85 130" stroke="#A8B5A0" stroke-width="0.5" fill="none" opacity="0.3"/>
+        <path d="M110 200 Q130 160 115 130" stroke="#A8B5A0" stroke-width="0.5" fill="none" opacity="0.3"/>
+      </svg>
+      <svg class="botanical botanical-2" viewBox="0 0 150 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="75" cy="75" r="40" stroke="#E8C4B8" stroke-width="0.5" fill="none" opacity="0.4"/>
+        <circle cx="75" cy="75" r="55" stroke="#E8C4B8" stroke-width="0.5" fill="none" opacity="0.3"/>
+        <circle cx="75" cy="75" r="70" stroke="#E8C4B8" stroke-width="0.3" fill="none" opacity="0.2"/>
+        <path d="M75 35 Q85 55 75 75 Q65 55 75 35Z" stroke="#C4928A" stroke-width="0.5" fill="none" opacity="0.4"/>
+        <path d="M75 115 Q65 95 75 75 Q85 95 75 115Z" stroke="#C4928A" stroke-width="0.5" fill="none" opacity="0.4"/>
+        <path d="M35 75 Q55 65 75 75 Q55 85 35 75Z" stroke="#C4928A" stroke-width="0.5" fill="none" opacity="0.4"/>
+        <path d="M115 75 Q95 85 75 75 Q95 65 115 75Z" stroke="#C4928A" stroke-width="0.5" fill="none" opacity="0.4"/>
+      </svg>
+      <svg class="botanical botanical-3" viewBox="0 0 120 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M60 190 Q55 150 60 100 Q40 80 20 50 Q50 70 60 95 Q60 60 70 10 Q75 60 65 95 Q80 70 110 50 Q85 80 65 100 Q70 150 60 190Z" stroke="#D4AF87" stroke-width="0.7" fill="none" opacity="0.35"/>
+      </svg>
+      <svg class="botanical botanical-4" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M50 10 Q70 30 50 50 Q30 30 50 10Z" stroke="#E8C4B8" stroke-width="0.5" fill="none" opacity="0.3"/>
+        <path d="M50 90 Q30 70 50 50 Q70 70 50 90Z" stroke="#E8C4B8" stroke-width="0.5" fill="none" opacity="0.3"/>
+        <path d="M10 50 Q30 30 50 50 Q30 70 10 50Z" stroke="#A8B5A0" stroke-width="0.5" fill="none" opacity="0.3"/>
+        <path d="M90 50 Q70 70 50 50 Q70 30 90 50Z" stroke="#A8B5A0" stroke-width="0.5" fill="none" opacity="0.3"/>
+      </svg>
+      <svg class="botanical botanical-5" viewBox="0 0 80 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M40 150 C35 120 20 100 10 70 C25 85 35 100 38 110 C30 80 35 40 40 10 C45 40 50 80 42 110 C45 100 55 85 70 70 C60 100 45 120 40 150Z" stroke="#C4928A" stroke-width="0.6" fill="none" opacity="0.3"/>
+      </svg>
+    </div>
+    <div class="hero-content">
+      <p class="hero-subtitle">a celebration of</p>
+      <h1 class="hero-title">Her World</h1>
+      <p class="hero-age">Sixteen</p>
+    </div>
+    <div class="scroll-indicator">
+      <span class="scroll-text">Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- Section 2: Gallery -->
+  <section class="gallery" id="gallery">
+    <div class="gallery-header">
+      <p class="section-label">Gallery</p>
+      <h2 class="section-title">Moments of Beauty</h2>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item gallery-item--portrait" data-reveal="circle">
+        <div class="gallery-image-wrapper">
+          <img src="https://images.unsplash.com/photo-1490750967868-88aa4f44baee?w=600&q=80" alt="Aesthetic moment" loading="lazy">
+          <div class="gallery-caption">
+            <span class="caption-number">01</span>
+            <span class="caption-text">Golden Hour</span>
+          </div>
+        </div>
+      </div>
+      <div class="gallery-item gallery-item--landscape" data-reveal="diagonal">
+        <div class="gallery-image-wrapper">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800&q=80" alt="Aesthetic moment" loading="lazy">
+          <div class="gallery-caption">
+            <span class="caption-number">02</span>
+            <span class="caption-text">Soft Light</span>
+          </div>
+        </div>
+      </div>
+      <div class="gallery-item gallery-item--portrait" data-reveal="inset">
+        <div class="gallery-image-wrapper">
+          <img src="https://images.unsplash.com/photo-1518895949257-7621c3c786d7?w=600&q=80" alt="Aesthetic moment" loading="lazy">
+          <div class="gallery-caption">
+            <span class="caption-number">03</span>
+            <span class="caption-text">Whispered Dreams</span>
+          </div>
+        </div>
+      </div>
+      <div class="gallery-item gallery-item--landscape" data-reveal="circle">
+        <div class="gallery-image-wrapper">
+          <img src="https://images.unsplash.com/photo-1501594907352-04cda38ebc29?w=800&q=80" alt="Aesthetic moment" loading="lazy">
+          <div class="gallery-caption">
+            <span class="caption-number">04</span>
+            <span class="caption-text">Timeless</span>
+          </div>
+        </div>
+      </div>
+      <div class="gallery-item gallery-item--square" data-reveal="diagonal">
+        <div class="gallery-image-wrapper">
+          <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=600&q=80" alt="Aesthetic moment" loading="lazy">
+          <div class="gallery-caption">
+            <span class="caption-number">05</span>
+            <span class="caption-text">Nature's Poetry</span>
+          </div>
+        </div>
+      </div>
+      <div class="gallery-item gallery-item--portrait" data-reveal="inset">
+        <div class="gallery-image-wrapper">
+          <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=80" alt="Aesthetic moment" loading="lazy">
+          <div class="gallery-caption">
+            <span class="caption-number">06</span>
+            <span class="caption-text">Ethereal</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: Mood Board -->
+  <section class="moodboard" id="moodboard">
+    <div class="moodboard-header">
+      <p class="section-label">Mood Board</p>
+      <h2 class="section-title">Curated Aesthetic</h2>
+    </div>
+    <div class="moodboard-grid" id="moodboardGrid">
+      <!-- Image tiles -->
+      <div class="mood-tile mood-tile--image" data-category="nature">
+        <img src="https://images.unsplash.com/photo-1487530811176-3780de880c2d?w=400&q=80" alt="Aesthetic" loading="lazy">
+        <div class="mood-tile-overlay">
+          <p class="mood-tile-quote">"Find beauty in the quiet moments"</p>
+        </div>
+      </div>
+      <div class="mood-tile mood-tile--color" data-color="#E8C4B8">
+        <div class="color-swatch" style="background:#E8C4B8"></div>
+        <span class="color-hex">#E8C4B8</span>
+        <span class="color-name">Blush</span>
+      </div>
+      <div class="mood-tile mood-tile--quote">
+        <blockquote>"She believed she could, so she did."</blockquote>
+      </div>
+      <div class="mood-tile mood-tile--image" data-category="aesthetic">
+        <img src="https://images.unsplash.com/photo-1495556650867-99590cea3657?w=400&q=80" alt="Aesthetic" loading="lazy">
+        <div class="mood-tile-overlay">
+          <p class="mood-tile-quote">"Elegance is the only beauty that never fades"</p>
+        </div>
+      </div>
+      <div class="mood-tile mood-tile--color" data-color="#A8B5A0">
+        <div class="color-swatch" style="background:#A8B5A0"></div>
+        <span class="color-hex">#A8B5A0</span>
+        <span class="color-name">Sage</span>
+      </div>
+      <div class="mood-tile mood-tile--image" data-category="texture">
+        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=400&q=80" alt="Texture" loading="lazy">
+        <div class="mood-tile-overlay">
+          <p class="mood-tile-quote">"Texture tells a story"</p>
+        </div>
+      </div>
+      <div class="mood-tile mood-tile--quote mood-tile--accent">
+        <blockquote>"The world is yours to design."</blockquote>
+      </div>
+      <div class="mood-tile mood-tile--color" data-color="#D4AF87">
+        <div class="color-swatch" style="background:#D4AF87"></div>
+        <span class="color-hex">#D4AF87</span>
+        <span class="color-name">Gold</span>
+      </div>
+      <div class="mood-tile mood-tile--image" data-category="nature">
+        <img src="https://images.unsplash.com/photo-1508739773434-c26b3d09e071?w=400&q=80" alt="Sunset" loading="lazy">
+        <div class="mood-tile-overlay">
+          <p class="mood-tile-quote">"Chase the light"</p>
+        </div>
+      </div>
+      <div class="mood-tile mood-tile--image" data-category="aesthetic">
+        <img src="https://images.unsplash.com/photo-1516541196182-6bdb0516ed27?w=400&q=80" alt="Aesthetic" loading="lazy">
+        <div class="mood-tile-overlay">
+          <p class="mood-tile-quote">"Beauty in simplicity"</p>
+        </div>
+      </div>
+      <div class="mood-tile mood-tile--color" data-color="#C4928A">
+        <div class="color-swatch" style="background:#C4928A"></div>
+        <span class="color-hex">#C4928A</span>
+        <span class="color-name">Deep Rose</span>
+      </div>
+      <div class="mood-tile mood-tile--quote">
+        <blockquote>"Bloom where you are planted."</blockquote>
+      </div>
+      <div class="mood-tile mood-tile--image" data-category="texture">
+        <img src="https://images.unsplash.com/photo-1528459801416-a9e53bbf4e17?w=400&q=80" alt="Aesthetic" loading="lazy">
+        <div class="mood-tile-overlay">
+          <p class="mood-tile-quote">"Every detail matters"</p>
+        </div>
+      </div>
+      <div class="mood-tile mood-tile--color" data-color="#F5F0EB">
+        <div class="color-swatch" style="background:#F5F0EB; border: 1px solid #e0d8d0"></div>
+        <span class="color-hex">#F5F0EB</span>
+        <span class="color-name">Cream</span>
+      </div>
+      <div class="mood-tile mood-tile--image" data-category="nature">
+        <img src="https://images.unsplash.com/photo-1490750967868-88aa4f44baee?w=400&q=80" alt="Flowers" loading="lazy">
+        <div class="mood-tile-overlay">
+          <p class="mood-tile-quote">"Grow through what you go through"</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mood Board Modal -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal-content" id="modalContent">
+      <button class="modal-close" id="modalClose" aria-label="Close">&times;</button>
+      <div class="modal-image-wrapper">
+        <img id="modalImage" src="" alt="">
+      </div>
+      <div class="modal-details">
+        <p class="modal-quote" id="modalQuote"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Section 4: Manifesto -->
+  <section class="manifesto" id="manifesto">
+    <div class="manifesto-content">
+      <div class="manifesto-line"><span>You are</span></div>
+      <div class="manifesto-line"><span>more extraordinary</span></div>
+      <div class="manifesto-line"><span>than you know.</span></div>
+      <div class="manifesto-line manifesto-break"><span>&nbsp;</span></div>
+      <div class="manifesto-line"><span>At sixteen,</span></div>
+      <div class="manifesto-line"><span>the world unfolds</span></div>
+      <div class="manifesto-line"><span>like a flower</span></div>
+      <div class="manifesto-line"><span>opening to the sun.</span></div>
+      <div class="manifesto-line manifesto-break"><span>&nbsp;</span></div>
+      <div class="manifesto-line"><span>You carry grace</span></div>
+      <div class="manifesto-line"><span>in every step,</span></div>
+      <div class="manifesto-line"><span>beauty in every thought,</span></div>
+      <div class="manifesto-line"><span>and light</span></div>
+      <div class="manifesto-line"><span>wherever you go.</span></div>
+      <div class="manifesto-line manifesto-break"><span>&nbsp;</span></div>
+      <div class="manifesto-line"><span>Dream boldly.</span></div>
+      <div class="manifesto-line"><span>Love fiercely.</span></div>
+      <div class="manifesto-line"><span>Be unapologetically</span></div>
+      <div class="manifesto-line manifesto-line--large"><span>you.</span></div>
+      <div class="manifesto-line manifesto-break"><span>&nbsp;</span></div>
+      <div class="manifesto-line manifesto-line--signature"><span>Happy Birthday, beautiful.</span></div>
+      <div class="manifesto-line manifesto-line--from"><span>— With all my love, Uncle</span></div>
+    </div>
+  </section>
+
+  <!-- Section 5: Footer -->
+  <footer class="footer" id="footer">
+    <div class="footer-content">
+      <div class="footer-signature">
+        <p class="footer-made">made with</p>
+        <svg class="footer-heart" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" fill="#C4928A"/>
+        </svg>
+        <p class="footer-by">by someone who thinks you're wonderful</p>
+      </div>
+      <div class="footer-sparkles" aria-hidden="true">
+        <span class="sparkle">&#10022;</span>
+        <span class="sparkle">&#10022;</span>
+        <span class="sparkle">&#10022;</span>
+      </div>
+      <p class="footer-year">MMXXVI</p>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
